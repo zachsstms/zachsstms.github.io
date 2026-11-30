@@ -187,13 +187,13 @@ In the future, I would like to extend this analysis to encompass a larger set of
 
 The plots above showcase the results from the test matrix. The computation took longer than expected (about a day to run in total)---that's why real world calculations and forecasting rely on [huge supercomputers](https://www.cisl.ucar.edu/ncar-wyoming-supercomputing-center). As such, I was honestly a little disappointed, as the computational expense forced me to reconsider the project objectives. However, the low fidelity methods can still provide some analytical support for some common rule of thumbs. For instance, [FlywithGreg](https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.youtube.com/shorts/k63jUlW0VqE&ved=2ahUKEwjeh9yv67CYAxXMJzQIHZLtLDcQy_kOegoIAggACAIIEBAL&opi=89978449&cd&psig=AOvVaw1wmR5cgMdpVlNf9H53ai7Q&ust=1796167466640000) is a cool youtube channel that discusses some analysis in this space. According to him, he uses conservative empirical rules to guide his flying decisions. For one, he will only fly in a strong lee if more than double the hill altitude:
 
-$$ H_{flying} \geq 2 \times H $$
+$$ H_{\text{flying}} \geq 2 \times H $$
 
 For horizontal distance, he advocates for the following rule of thumb:
 
-$$ D_{horizontal}\geq 10 \times H $$
+$$ D_{\text{horizontal}}\geq 10 \times H $$
 
-Regarding my results, consider the test case where $U=5 [m/s]$ and $s=3$. This test case would result in the "roughest" flying conditions, as it is the fastest wind speed and steepest terrain condition computed. Looking at the vorticity concentrations, we can see that there is a sharp decrease in vorticity at around 500 grid cells, with a effective hill height of $\approx 60$ grid cells. Naturally, this results in the following:
+Regarding my results, consider the test case where $U=5 [m/s]$ and $s=3$. This test case would result in the "roughest" flying conditions, as it is the fastest wind speed and steepest terrain condition computed, usually resulting in the highest vorticity concentrations. Looking at the vorticity concentrations, we can see that there is a sharp decrease in vorticity at around $500$ grid cells, with a effective hill height of $\approx 60$ grid cells. Naturally, this results in the following:
 
 $$ D_{horizontal}\approx 8.33 $$
 
